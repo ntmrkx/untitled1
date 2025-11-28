@@ -12,11 +12,12 @@ public class IteratorListik implements Iterator<Integer> {
 
     @Override
     public boolean hasNext() {
-        return false;
+        return actualIndex > -1;
     }
 
     @Override
     public Integer next() {
-        return 0;
+        actualIndex--;
+        return listik.get(actualIndex+1);
     }
 }
