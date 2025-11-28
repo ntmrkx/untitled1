@@ -8,7 +8,10 @@ public class Listik implements Iterable<Integer>{
         listik.add(num);
     }
 
-//sex
+    public int size(){
+        return listik.size();
+    }
+
     @Override
     public Iterator<Integer> iterator() {
         return null;
